@@ -1,0 +1,10 @@
+/* ornamentos.css — flores (imágenes con transparencia), florón bajo títulos y crédito del pie */
+.flores{position:absolute;z-index:2;height:auto;pointer-events:none;user-select:none}
+.flores-top{top:0;right:0;width:min(62%,300px)}
+.flores-lado{top:-20px;left:-24px;width:42%;max-width:200px;opacity:.9;z-index:0}
+.flores-pie{bottom:0;left:50%;transform:translateX(-50%);width:min(100%,520px)}
+.titulo-seccion::after{content:"";display:block;width:120px;height:10px;margin:.7rem auto 0;background:
+  radial-gradient(circle,var(--oro) 3px,transparent 3.5px) center/10px 10px no-repeat,
+  linear-gradient(90deg,transparent,var(--oro) 45%,transparent 45%,transparent 55%,var(--oro) 55%,transparent) center/100% 1px no-repeat}
+.footer-credit{position:relative;z-index:3;width:fit-content;margin:1rem auto 0;padding:0 1rem;border-radius:999px;background:#fff4e8dd;font-size:.95rem;color:var(--texto)}
+.footer-credit a{display:inline-block;padding:.7rem .4rem;color:#3773C5;font-weight:700;text-decoration:underline;text-underline-offset:3px}

@@ -1,0 +1,11 @@
+/* variables.css — paleta y tipografía (Lea Danae XV) */
+:root{
+  --rosa-pastel:#FAD8D8; --rosa-viejo:#D99A9D; --malva:#7B435B;
+  --oro:#C6A36A; --marfil:#FFF4E8; --salvia:#899477;
+  --texto:#4a2f3d; --titulo:#7B435B; --acento-texto:#9a6478;
+  --tarjeta:#FFF4E8; --boton:#7B435B;
+  --f-script:'Great Vibes',cursive;
+  --f-titulo:'Cormorant Garamond',Georgia,serif;
+  --f-texto:'Lora',Georgia,serif;
+  --ancho-contenido:100%;
+}

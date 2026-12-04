@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FAD8D8">
+  <meta name="color-scheme" content="light">
+  <title>Lea Danae — Mis XV años</title>
+  <meta name="description" content="Estás invitado a los XV años de Lea Danae Tamayo Balam — 19 de diciembre de 2026.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mis XV años — Lea Danae">
+  <meta property="og:description" content="Estás invitado a celebrar mis XV años. 19 de diciembre de 2026">
+  <!-- PENDIENTE: cambiar TUUSUARIO y REPO por la URL final de GitHub Pages -->
+  <meta property="og:image" content="https://TUUSUARIO.github.io/REPO/assets/images/og.jpg">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lora:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css?v=1">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/effects.css">
+  <link rel="stylesheet" href="css/tipografia.css?v=1">
+  <link rel="stylesheet" href="css/itinerario.css">
+  <link rel="stylesheet" href="css/detalles.css">
+  <link rel="stylesheet" href="css/ornamentos.css?v=1">
+  <link rel="stylesheet" href="css/fotos.css?v=1">
+  <link rel="stylesheet" href="css/ubicacion.css">
+  <link rel="stylesheet" href="css/sobre.css">
+  <link rel="stylesheet" href="css/pase.css?v=1">
+  <style>
+    /* Recorta lo que sobresale (flores de las esquinas) para que la página mida el ancho de la pantalla */
+    html { overflow-x: hidden; }
+    main { overflow-x: hidden; }
+    @supports (overflow: clip) { main { overflow-x: clip; } }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       DATOS DEL EVENTO (los lee el JS: cuenta regresiva, WhatsApp y calendario)
+       Si cambias algo aquí, cámbialo también en los textos de abajo.
+       ============================================================ -->
+  <script id="evento" type="application/json">
+  {
+    "titulo": "Mis XV años",
+    "festejada": "Lea Danae",
+    "nombreCompleto": "Lea Danae Tamayo Balam",
+    "fecha": "2026-12-19T17:00:00-05:00",
+    "fin": "2026-12-20T04:00:00-05:00",
+    "whatsapp": "529871011899",
+    "ceremonia": { "hora": "5:00 PM", "lugar": "Iglesia San José del Mar" },
+    "recepcion": { "hora": "9:00 PM", "lugar": "Salón Los Ángeles" },
+    "vestimenta": "Formal · Casual"
+  }
+  </script>
+
+  <!-- Sprite SVG: íconos y adornos (colores de la paleta) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-iglesia" viewBox="0 0 64 64">
+        <path
+          d="M32 4v10M27 8h10M20 26l12-10 12 10v32H20zM8 58V40l12-8M56 58V40L44 32M4 58h56M28 58V46a4 4 0 0 1 8 0v12" />
+      </symbol>
+      <symbol id="i-pastel" viewBox="0 0 64 64">
+        <path d="M12 56h40M16 56V40h32v16M20 40V28h24v12M16 48c4 4 8 4 16 0s12-4 16 0M32 28v-9" />
+        <ellipse cx="32" cy="14" rx="2.5" ry="4" />
+      </symbol>
+      <symbol id="i-corazon" viewBox="0 0 64 64">
+        <path d="M32 54C8 36 8 16 22 14c6-1 10 3 10 8 0-5 4-9 10-8 14 2 14 22-10 40z" />
+      </symbol>
+      <symbol id="d-divisor-corazon" viewBox="0 0 200 20">
+        <path d="M0 10 H88 M112 10 H200" fill="none" stroke="#D99A9D" stroke-width="1.4" stroke-linecap="round" />
+        <path transform="translate(100 10) scale(.9)"
+          d="M0 6 C-12 -2 -9 -12 -3 -10 C-1 -9 0 -7 0 -6 C0 -7 1 -9 3 -10 C9 -12 12 -2 0 6Z" fill="#D99A9D" />
+      </symbol>
+      <symbol id="d-sobre" viewBox="0 0 300 100">
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="90" y="12" width="120" height="76" rx="3" />
+          <path d="M90 12 L150 56 L210 12 M90 88 L132 50 M210 88 L168 50" />
+        </g>
+        <path transform="translate(150 52) scale(1.55)"
+          d="M0 6 C-12 -2 -9 -12 -3 -10 C-1 -9 0 -7 0 -6 C0 -7 1 -9 3 -10 C9 -12 12 -2 0 6Z" fill="#D99A9D" />
+      </symbol>
+      <symbol id="d-vestimenta" viewBox="0 0 210 140">
+        <g transform="translate(18 5)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M32 16 Q40 6 50 15 Q60 6 68 16" />
+          <path d="M32 16 C32 28 38 38 43 44 M68 16 C68 28 62 38 57 44 M43 44 L50 50 L57 44" />
+          <path d="M43 44 C26 56 8 90 5 114 M57 44 C74 56 92 90 95 114 M5 114 C28 132 72 132 95 114" />
+          <path
+            d="M50 50 C48 80 44 108 42 128 M50 50 C52 80 56 108 58 128 M47 48 C36 74 24 100 20 124 M53 48 C64 74 76 100 80 124 M45 46 C30 68 16 96 12 120 M55 46 C70 68 84 96 88 120"
+            stroke-width="1.3" />
+        </g>
+        <g transform="translate(128 5)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M22 6 L10 12 L6 22 V66 H16 V34 M48 6 L60 12 L64 22 V66 H54 V34" />
+          <path d="M16 34 L19 76 H51 L54 34" />
+          <path d="M22 6 L35 24 L48 6 M22 6 C24 26 30 38 35 50 M48 6 C46 26 40 38 35 50 M35 24 V50" />
+          <path d="M30 9 L35 12 L30 15 Z M40 9 L35 12 L40 15 Z" />
+          <circle cx="35" cy="12" r="1.8" />
+          <circle cx="35" cy="58" r="1.3" />
+          <circle cx="35" cy="66" r="1.3" />
+          <path d="M19 76 L22 126 H33 L35 92 L37 126 H48 L51 76" />
+        </g>
+        <path transform="translate(10 58)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2Z" stroke="#D99A9D"
+          stroke-width="1.4" fill="none" stroke-linejoin="round" />
+        <path transform="translate(204 26) scale(1.1)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2Z"
+          stroke="#D99A9D" stroke-width="1.4" fill="none" stroke-linejoin="round" />
+        <path transform="translate(192 104) scale(0.9)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2Z"
+          stroke="#D99A9D" stroke-width="1.4" fill="none" stroke-linejoin="round" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- 01. Bienvenida: libro de cuento -->
+  <div class="bienvenida" id="bienvenida">
+    <img class="flores sobre-flores-a" src="assets/images/flowers-top.webp" alt="" aria-hidden="true"
+      onerror="this.style.display='none'">
+    <img class="flores sobre-flores-b" src="assets/images/flowers-bottom.webp" alt="" aria-hidden="true"
+      onerror="this.style.display='none'">
+    <div class="libro">
+      <div class="libro-paginas"></div>
+      <div class="libro-tapa">
+        <img class="libro-img" src="assets/images/book-cover.webp" alt="" aria-hidden="true"
+          onerror="this.style.display='none'">
+        <p class="libro-titulo"><span>Érase</span><span>una</span><span>vez</span></p>
+        <button type="button" class="sello" aria-label="Abrir invitación"><span>LD</span></button>
+      </div>
+    </div>
+    <p class="indicacion">Toca el libro para abrirlo</p>
+  </div>
+
+  <button type="button" class="musica pausada" id="toggle-musica" aria-label="Activar música"
+    aria-pressed="false">♪</button>
+  <audio id="musica-fondo" src="assets/audio/music.mp3" loop preload="none"></audio>
+
+  <!-- 02. Portada -->
+  <header class="hero">
+    <img class="hero-foto" src="assets/images/hero.webp" alt="Lea Danae" fetchpriority="high" onerror="this.style.display='none';this.parentNode.classList.add('sin-foto')">
+    <img class="flores flores-top" src="assets/images/flowers-top.webp" alt="" aria-hidden="true"
+      onerror="this.style.display='none'">
+    <div class="hero-contenido">
+      <img class="corona" src="assets/images/crown.webp" alt="" aria-hidden="true"
+        onerror="this.style.display='none'">
+      <p class="hero-xv">Mis XV años</p>
+      <h1 class="nombre">Lea Danae</h1>
+      <div class="linea"></div>
+      <p class="fecha">19 de diciembre de 2026</p>
+    </div>
+    <p class="desliza">Desliza ↓</p>
+  </header>
+
+  <main>
+    <!-- 03. El cuento -->
+    <section class="reveal cuento" id="cuento">
+      <img class="flores flores-lado" src="assets/images/flowers-side.webp" alt="" aria-hidden="true"
+        onerror="this.style.display='none'">
+      <h2 class="erase">Érase una vez…</h2>
+      <p class="texto">Una pequeña princesa que llegó al mundo para llenar de alegría los corazones de su familia.</p>
+      <p class="texto bloque-extra">Con el paso de los años, entre juegos, sueños, sonrisas y muchas aventuras, aquella
+        pequeña fue creciendo. Sus pasos se hicieron más firmes, sus sueños más grandes y su mundo se llenó de nuevas
+        ilusiones.</p>
+      <p class="texto bloque-extra">Hoy, aquella pequeña se ha convertido en una hermosa jovencita que está por
+        comenzar un capítulo maravilloso de su vida: sus XV años.</p>
+      <p class="texto bloque-extra">Agradecida con Dios por sus bendiciones, y acompañada del amor de sus padres,
+        Guillermo Tamayo y Margely Balam, así como del cariño de sus padrinos, Gloria Erguera y Efraín Balam, desea
+        compartir esta noche tan especial con las personas que forman parte de su historia.</p>
+      <p class="texto bloque-extra">Por eso, tengo el honor de invitarte a celebrar conmigo este momento inolvidable.
+      </p>
+      <p class="texto bloque-extra">Porque los cuentos más bonitos no terminan en un final feliz… continúan
+        escribiéndose con cada recuerdo que compartimos.</p>
+    </section>
+
+    <!-- 04. Familia -->
+    <section class="reveal" id="familia">
+      <h2 class="titulo-seccion">Mi familia</h2>
+      <div class="bloque-extra">
+        <p class="texto">Con el amor de mis padres</p>
+        <p class="texto">Guillermo Tamayo<br>Margely Balam</p>
+      </div>
+      <div class="bloque-extra">
+        <p class="texto">Y el cariño de mis padrinos</p>
+        <p class="texto">Gloria Erguera<br>Efraín Balam</p>
+      </div>
+    </section>
+
+    <!-- Foto 1 -->
+    <section class="reveal foto-seccion">
+      <div class="galeria-grid">
+        <button type="button" class="foto" data-foto="assets/images/gallery-01.webp" aria-label="Ver foto 1">
+          <img src="assets/images/gallery-01.webp" alt="Lea Danae, foto 1" loading="lazy">
+        </button>
+      </div>
+    </section>
+
+    <svg class="divisor" viewBox="0 0 200 20" aria-hidden="true">
+      <use href="#d-divisor-corazon" />
+    </svg>
+
+    <!-- 05. Cuenta regresiva -->
+    <section class="reveal">
+      <h2 class="titulo-seccion">Falta poco para mi gran noche</h2>
+      <div class="regresiva" role="timer" aria-live="off" data-fecha="2026-12-19T17:00:00-05:00">
+        <div class="bloque">
+          <div class="num" id="cnt-dias">00</div>
+          <div class="label">Días</div>
+        </div>
+        <div class="bloque">
+          <div class="num" id="cnt-hrs">00</div>
+          <div class="label">Hrs</div>
+        </div>
+        <div class="bloque">
+          <div class="num" id="cnt-min">00</div>
+          <div class="label">Min</div>
+        </div>
+        <div class="bloque">
+          <div class="num" id="cnt-seg">00</div>
+          <div class="label">Seg</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 y 07. Ceremonia y recepción -->
+    <section class="reveal" id="lugares">
+      <h2 class="titulo-seccion">Dónde y cuándo</h2>
+      <div class="eventos-grid">
+        <article class="evento">
+          <svg class="ico" aria-hidden="true">
+            <use href="#i-iglesia" />
+          </svg>
+          <h3>Ceremonia religiosa</h3>
+          <div class="ubic-detalle">
+            <div class="ubic-hora">5:00<small>PM</small></div>
+            <div class="ubic-lugar">Iglesia San José del Mar</div>
+          </div>
+          <!-- PENDIENTE: link de Google Maps de la iglesia -->
+          <a class="mapa" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z" />
+              <circle cx="12" cy="10" r="2.4" />
+            </svg>
+            <span>Ver ubicación</span>
+          </a>
+        </article>
+        <article class="evento">
+          <svg class="ico" aria-hidden="true">
+            <use href="#i-pastel" />
+          </svg>
+          <h3>Recepción</h3>
+          <div class="ubic-detalle">
+            <div class="ubic-hora">9:00<small>PM</small></div>
+            <div class="ubic-lugar">Salón Los Ángeles</div>
+          </div>
+          <!-- PENDIENTE: link de Google Maps del salón -->
+          <a class="mapa" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z" />
+              <circle cx="12" cy="10" r="2.4" />
+            </svg>
+            <span>Ver ubicación</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 08. Itinerario -->
+    <section class="reveal" id="itinerario">
+      <h2 class="titulo-seccion">Itinerario</h2>
+      <ol class="pasos">
+        <li class="paso" style="--i:0"><span class="hora">5:00 PM</span><span class="act">Misa</span></li>
+        <li class="paso" style="--i:1"><span class="hora">9:00 PM</span><span class="act">Recepción social</span></li>
+        <li class="paso" style="--i:2"><span class="hora">10:30 PM</span><span class="act">Vals de la quinceañera y
+            brindis</span></li>
+        <li class="paso" style="--i:3"><span class="hora">11:00 PM</span><span class="act">Cena</span></li>
+        <li class="paso" style="--i:4"><span class="hora">12:30 AM</span><span class="act">Se abre la pista de
+            baile</span></li>
+        <li class="paso" style="--i:5"><span class="hora">4:00 AM</span><span class="act">Fin del evento</span></li>
+      </ol>
+    </section>
+
+    <svg class="divisor" viewBox="0 0 200 20" aria-hidden="true">
+      <use href="#d-divisor-corazon" />
+    </svg>
+
+    <!-- 09. Galería: foto 2 -->
+    <section class="reveal foto-seccion">
+      <h2 class="titulo-seccion">Mis momentos</h2>
+      <div class="galeria-grid">
+        <button type="button" class="foto" data-foto="assets/images/gallery-02.webp" aria-label="Ver foto 2">
+          <img src="assets/images/gallery-02.webp" alt="Lea Danae, foto 2" loading="lazy">
+        </button>
+      </div>
+    </section>
+
+    <!-- 10. Vestimenta -->
+    <section class="reveal" id="vestimenta">
+      <h2 class="titulo-seccion">Vestimenta</h2>
+      <p class="formal">Formal · Casual</p>
+      <svg class="ico par" viewBox="0 0 210 140" role="img" aria-label="Vestido y traje">
+        <use href="#d-vestimenta" />
+      </svg>
+    </section>
+
+    <svg class="divisor" viewBox="0 0 200 20" aria-hidden="true">
+      <use href="#d-divisor-corazon" />
+    </svg>
+
+    <!-- 11. Regalos: lluvia de sobres -->
+    <section class="reveal" id="regalo">
+      <h2 class="titulo-seccion">Lluvia de sobres</h2>
+      <svg class="ico sobre" viewBox="0 0 300 100" aria-hidden="true">
+        <use href="#d-sobre" />
+      </svg>
+      <p class="texto">Tu compañía es nuestro mejor regalo.</p>
+      <p class="texto bloque-extra">Si deseas obsequiarme algo, tendremos lluvia de sobres.</p>
+    </section>
+
+    <svg class="divisor" viewBox="0 0 200 20" aria-hidden="true">
+      <use href="#d-divisor-corazon" />
+    </svg>
+
+    <!-- 12. Confirmación de asistencia (sin pases ni lista de invitados) -->
+    <section class="reveal" id="rsvp">
+      <h2 class="titulo-seccion">Confirma tu asistencia</h2>
+
+      <div class="pase-wrap">
+      <form class="pase" id="rsvp-form" data-whatsapp="529871011899" novalidate>
+        <img class="pase-flores pf-a" src="assets/images/flowers-top.webp" alt="" aria-hidden="true" onerror="this.style.display='none'">
+        <img class="pase-flores pf-b" src="assets/images/flowers-bottom.webp" alt="" aria-hidden="true" onerror="this.style.display='none'">
+        <div class="pase-top" id="pase-cabeza">
+          <span class="brillo"></span><span class="reflejo"></span>
+          <img class="pase-corona" src="assets/images/crown.webp" alt="" aria-hidden="true" onerror="this.style.display='none'">
+          <svg class="cinta" viewBox="0 0 360 90" aria-hidden="true">
+            <defs><linearGradient id="g-cinta" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eda3ae"/><stop offset=".5" stop-color="#fad3d6"/><stop offset="1" stop-color="#eda3ae"/></linearGradient>
+            <path id="arco-pase" d="M46 58 Q180 22 314 58"/></defs>
+            <path d="M30 40 L8 52 L24 60 L8 76 L52 70 L52 44Z" fill="#cf7f8c" stroke="#C6A36A" stroke-width="2"/>
+            <path d="M330 40 L352 52 L336 60 L352 76 L308 70 L308 44Z" fill="#cf7f8c" stroke="#C6A36A" stroke-width="2"/>
+            <path d="M24 34 Q180 -8 336 34 L328 76 Q180 40 32 76Z" fill="url(#g-cinta)" stroke="#C6A36A" stroke-width="2.5" stroke-linejoin="round"/>
+            <text><textPath href="#arco-pase" startOffset="50%" text-anchor="middle">Mi pase especial</textPath></text>
+          </svg>
+          <h3 class="nombre-inv">Lea Danae</h3>
+          <p class="eyebrow">Mis XV años</p>
+          <svg class="divisor" viewBox="0 0 200 20" aria-hidden="true"><use href="#d-divisor-corazon"/></svg>
+          <div class="datos"><span class="dato">19 de diciembre de 2026</span></div>
+        </div>
+        <div class="perfora"></div>
+
+        <div class="pase-body">
+          <div class="campo-nombre" id="campo-nombre">
+            <label class="pregunta" for="rsvp-nombre">Tu nombre</label>
+            <input type="text" id="rsvp-nombre" autocomplete="name" maxlength="60">
+          </div>
+
+          <fieldset>
+            <legend class="pregunta">¿Me acompañarás?</legend>
+            <div class="elecciones">
+              <label class="eleccion"><input type="radio" name="asiste" value="si"><span><b>♥</b>Sí, ahí estaré</span></label>
+              <label class="eleccion"><input type="radio" name="asiste" value="no"><span><b>✕</b>No podré asistir</span></label>
+            </div>
+          </fieldset>
+
+          <div>
+            <label class="pregunta" for="mensaje">Mensaje para mí (opcional)</label>
+            <textarea id="mensaje" maxlength="200" placeholder="Una dedicatoria…"></textarea>
+          </div>
+
+          <button type="submit" class="enviar" id="enviar" disabled>Confirmar por WhatsApp</button>
+          <p class="nota" id="nota">Elige una opción para continuar</p>
+        </div>
+
+        <div class="gracias" id="gracias" aria-live="polite">
+          <div class="check"><svg viewBox="0 0 24 24"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3 id="gracias-titulo">¡Gracias, te esperamos!</h3>
+          <p id="gracias-texto"></p>
+          <div class="acciones">
+            <a class="btn-sec fuerte" id="wa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+            <button type="button" class="btn-sec" id="cal">Agregar al calendario</button>
+          </div>
+          <button type="button" class="cambiar" id="cambiar">Cambiar mi respuesta</button>
+        </div>
+      </form>
+      </div>
+    </section>
+
+    <!-- 13. Cierre -->
+    <section class="reveal">
+      <img class="carroza" src="assets/images/carriage.webp" alt="" aria-hidden="true" onerror="this.style.display='none'">
+      <p class="cierre-script">Tu presencia es importante para mí.<br>Te espero.</p>
+    </section>
+
+    <!-- Foto 3 -->
+    <section class="reveal foto-seccion">
+      <div class="galeria-grid">
+        <button type="button" class="foto" data-foto="assets/images/gallery-03.webp" aria-label="Ver foto 3">
+          <img src="assets/images/gallery-03.webp" alt="Lea Danae, foto 3" loading="lazy">
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <img class="flores flores-pie" src="assets/images/flowers-bottom.webp" alt="" aria-hidden="true"
+      onerror="this.style.display='none'">
+    Lea Danae &middot; Mis XV años &middot; 2026
+    <p class="footer-credit">Desarrollado por <a href="https://aclsys.net/servicios" target="_blank"
+        rel="noopener">ACLSYS</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/rsvp.js"></script>
+  <script src="js/effects.js"></script>
+</body>
+
+</html>

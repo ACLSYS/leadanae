@@ -1,0 +1,26 @@
+/* pase.css — pase de confirmación estilo boleto: bordes con muescas, marco dorado, cinta y corona.
+   Cargar después de sobre.css. Los botones (Sí/No, enviar, WhatsApp, calendario) no cambian. */
+#rsvp .pase-wrap{max-width:440px;margin:1.4rem auto 0;filter:drop-shadow(0 14px 22px #7b435b44)}
+#rsvp .pase{margin-top:0;padding:12px;border-radius:6px;box-shadow:none;overflow:hidden;
+  background:linear-gradient(135deg,#f3b9c6,#fbdde0 50%,#eeacbc);
+  -webkit-mask:radial-gradient(circle 11px at 0 22px,#0000 97%,#000) left/52% 44px repeat-y,radial-gradient(circle 11px at 100% 22px,#0000 97%,#000) right/52% 44px repeat-y;
+  mask:radial-gradient(circle 11px at 0 22px,#0000 97%,#000) left/52% 44px repeat-y,radial-gradient(circle 11px at 100% 22px,#0000 97%,#000) right/52% 44px repeat-y}
+#rsvp .pase::before{content:"";position:absolute;inset:12px;z-index:0;border-radius:3px;border:1.5px solid #e59aab;
+  background:radial-gradient(120% 80% at 50% 0,#fffaf5,#fef2ec 70%,#fbe0e0)}
+#rsvp .pase::after{content:"";position:absolute;inset:22px;z-index:1;border:1.5px solid var(--oro);border-radius:2px;pointer-events:none}
+#rsvp .pase>*{position:relative;z-index:2}
+#rsvp .pase>.pase-flores{position:absolute;z-index:1;width:150px;height:auto;pointer-events:none}
+.pf-a{top:6px;right:6px}.pf-b{bottom:6px;left:6px}
+#rsvp .pase-top{background:none;color:var(--malva);padding:2.4rem 1.6rem 1rem}
+#rsvp .pase-top::after{display:none}
+#rsvp .pase-top .brillo{opacity:.5}
+#rsvp .perfora{display:none}
+.pase-corona{width:110px;margin:0 auto -4px}
+.cinta{display:block;width:min(100%,300px);margin:0 auto}
+.cinta text{font-family:var(--f-script);font-size:30px;fill:#8c3048}
+#rsvp .nombre-inv{font-size:3.6rem;color:#933a50;margin:.1rem 0 0}
+#rsvp .eyebrow{margin-top:.2rem;font-family:var(--f-titulo);font-weight:700;font-size:1rem;letter-spacing:.3em;text-transform:uppercase;color:#8c4050}
+#rsvp .pase-top .divisor{margin:.7rem auto .5rem}
+#rsvp .dato{background:none;border:0;padding:0;font-family:var(--f-titulo);font-size:1.2rem;color:#8c4050}
+#rsvp .pase-body{padding:1rem 2rem 2.4rem}
+#rsvp .gracias{padding:2.6rem 2rem}

@@ -1,0 +1,9 @@
+/* itinerario.css — línea de tiempo vertical con horas */
+#itinerario .pasos{position:relative;margin:1.6rem auto 0;max-width:420px;text-align:left;padding-left:1.4rem;border-left:1px solid var(--oro)}
+#itinerario .paso{position:relative;display:grid;grid-template-columns:5.6rem 1fr;gap:.8rem;align-items:center;padding:.9rem 0}
+#itinerario .paso::before{content:"";position:absolute;left:calc(-1.4rem - 4px);top:50%;width:7px;height:7px;transform:translateY(-50%) rotate(45deg);background:var(--oro)}
+#itinerario .hora{font-family:var(--f-titulo);font-weight:700;font-size:1.15rem;color:var(--malva)}
+#itinerario .act{font-size:1.02rem;line-height:1.4}
+.js #itinerario .paso{opacity:0;transform:translateX(-10px);transition:opacity .6s ease,transform .6s ease;transition-delay:calc(var(--i,0)*.1s + .15s)}
+.js #itinerario.visible .paso{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js #itinerario .paso{opacity:1;transform:none;transition:none}}

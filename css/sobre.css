@@ -1,0 +1,30 @@
+/* sobre.css — bienvenida: libro de cuento que se abre */
+.bienvenida{position:fixed;inset:0;z-index:10;overflow:hidden;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  background:#FAD8D8 url("../assets/images/bg-castle.webp") center/cover no-repeat;
+  transition:opacity .6s ease 1s,visibility 0s linear 1.6s}
+.bienvenida.oculta{opacity:0;visibility:hidden;pointer-events:none}
+.bienvenida .flores{z-index:1}
+.sobre-flores-a{top:0;right:0;width:min(62%,300px)}
+.sobre-flores-b{bottom:0;left:0;width:min(62%,300px);transform:rotate(180deg)}
+
+.libro{position:relative;z-index:2;width:min(74vw,330px);aspect-ratio:3/4;perspective:1200px;animation:flota 5s ease-in-out infinite}
+@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.libro-paginas{position:absolute;inset:1.5% 0 1.5% 2%;border-radius:2px 6px 6px 2px;background:#fff4e8;
+  box-shadow:inset 0 0 0 1px #c6a36a66,3px 3px 0 #f1e3cf,6px 6px 0 #e8d6bc,0 14px 30px #7b435b55}
+.libro-tapa{position:absolute;inset:0;overflow:hidden;border-radius:2px 8px 8px 2px;transform-origin:left center;backface-visibility:hidden;
+  background:linear-gradient(145deg,#ecd3e8,#d9b3d3);
+  box-shadow:inset 0 0 0 6px #e7c3cc,inset 0 0 0 7px #c6a36a99,inset 0 0 0 16px #d9b8d6,inset 0 0 0 17px #c6a36a66,0 12px 30px #7b435b66;
+  transition:transform 1.1s cubic-bezier(.5,.1,.2,1)}
+.bienvenida.oculta .libro-tapa{transform:rotateY(-165deg)}
+.libro-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.libro-titulo{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;
+  font-family:var(--f-script);font-size:clamp(2.4rem,12vw,3.4rem);line-height:.95;color:#8c6d3a;text-shadow:0 1px 0 #fff9}
+.libro-titulo span{display:block}
+.sello{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);width:56px;height:56px;border-radius:46% 54% 52% 48%/52% 46% 54% 48%;
+  display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 34% 28%,#ecd9ae,var(--oro) 55%,#8c6d3a);
+  box-shadow:0 4px 10px #5a2d4255,inset 0 2px 4px #ffffff77,inset 0 -3px 5px #00000033;animation:latido 2.4s ease-in-out infinite}
+.sello span{font-family:var(--f-script);font-size:1.6rem;color:#5a2d42}
+@keyframes latido{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.08)}}
+.indicacion{position:absolute;left:50%;bottom:calc(7% + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:2;white-space:nowrap;font-family:var(--f-titulo);font-style:italic;font-size:1.15rem;color:var(--malva)}
+@media(prefers-reduced-motion:reduce){.libro,.sello{animation:none}.libro-tapa{transition:none}.bienvenida{transition:none}}

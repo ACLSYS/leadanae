@@ -1,0 +1,4 @@
+/* detalles.css — vestimenta y lluvia de sobres (líneas en rosa viejo y malva) */
+.ico.par{width:min(74%,260px);height:auto;aspect-ratio:210/140;margin:1.4rem auto 0;color:var(--rosa-viejo);stroke:currentColor}
+.ico.sobre{width:min(90%,300px);height:auto;aspect-ratio:300/100;margin:1rem auto 1.4rem;color:var(--malva);stroke:currentColor}
+#regalo .texto{color:var(--malva)}

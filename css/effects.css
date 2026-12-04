@@ -1,0 +1,6 @@
+/* effects.css — un solo movimiento de portada; el resto queda quieto (menos es más) */
+.bienvenida.oculta~.hero .hero-foto{animation:acercar 14s ease-out forwards}
+@keyframes acercar{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero-contenido{animation:sube 1.2s cubic-bezier(.2,.7,.2,1) .4s both}
+@keyframes sube{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.bienvenida.oculta~.hero .hero-foto,.hero-contenido{animation:none}}

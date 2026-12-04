@@ -1,0 +1,8 @@
+/* fotos.css — fotos repartidas por la invitación */
+.foto-seccion{padding-top:2rem;padding-bottom:2rem}
+.foto-seccion .galeria-grid{max-width:440px;margin:0 auto;padding:0 .7rem}
+.foto-seccion .foto{cursor:zoom-in;outline:1px solid #c6a36a99;outline-offset:6px;border-radius:6px}
+.foto-seccion .foto img{max-height:78svh;object-fit:cover;object-position:center 30%}
+.js .foto-seccion .foto img{transform:scale(1.07);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.js .foto-seccion.visible .foto img{transform:none}
+@media(prefers-reduced-motion:reduce){.js .foto-seccion .foto img{transform:none;transition:none}}

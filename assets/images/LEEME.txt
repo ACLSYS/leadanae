@@ -1,0 +1,16 @@
+Imágenes de la invitación (WebP, menos de 200 KB c/u; og.jpg en JPG)
+
+bg-castle.webp        Fondo acuarela con castillo (sobre y portada)   1080x1920
+bg-paper.webp         Textura de papel para secciones                 1080x1920
+hero.webp             Foto principal de Lea Danae                     1080x1620
+flowers-top.webp      Flores esquina superior (transparente)          800 px ancho
+flowers-side.webp     Flores laterales (transparente)                 600 px ancho
+flowers-bottom.webp   Flores del pie (transparente)                  1000 px ancho
+crown.webp            Corona o tiara dorada (transparente)            600 px ancho
+carriage.webp         Carroza, opcional (transparente)                700 px ancho
+gallery-01.webp       Foto 1 de Lea Danae                            1200 px ancho
+gallery-02.webp       Foto 2
+gallery-03.webp       Foto 3
+og.jpg                Vista previa al compartir por WhatsApp         1200x630
+
+Música: assets/audio/music.mp3 (128 kbps)

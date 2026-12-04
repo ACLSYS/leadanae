@@ -1,0 +1,36 @@
+/* main.css — layout general (móvil primero) */
+body{font-size:1rem;line-height:1.5;overflow-x:clip;background-color:var(--rosa-pastel);
+  background-image:url("../assets/images/bg-paper.webp"),radial-gradient(70% 40% at 15% 15%,#fff4e8aa,transparent 70%),radial-gradient(60% 40% at 90% 70%,#d99a9d55,transparent 70%);
+  background-size:cover,auto,auto;background-attachment:scroll}
+section{position:relative;max-width:var(--ancho-contenido);margin:0 auto;padding:3.5rem 1.4rem;text-align:center}
+/* Portada */
+.hero{position:relative;overflow:hidden;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;color:var(--marfil);
+  padding:calc(3rem + env(safe-area-inset-top,0px)) 1.25rem calc(4.5rem + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,var(--malva),#a56b7d)}
+.hero-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:0}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#7b435b33 0%,#7b435b00 35%,#7b435b00 50%,#5a2d42dd 100%)}
+.hero-contenido{position:relative;z-index:3;width:100%;max-width:560px}
+.hero .corona{width:min(55%,200px);margin:0 auto .4rem}
+.hero-xv{font-family:var(--f-titulo);font-style:italic;font-size:1.5rem;color:var(--marfil)}
+.nombre{font-family:var(--f-script);font-weight:400;font-size:clamp(4rem,19vw,6rem);line-height:1;color:#fff;text-shadow:0 2px 16px #3a1b2a99}
+.linea{width:56px;height:1px;background:var(--oro);margin:.9rem auto}
+.fecha{font-family:var(--f-titulo);font-size:1.4rem;font-weight:600;letter-spacing:.06em}
+.desliza{position:absolute;z-index:3;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);font-size:.85rem;color:var(--marfil);animation:rebote 2s ease-in-out infinite}
+@keyframes rebote{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+/* Aparición */
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.visible{opacity:1;transform:none}
+.cuento{background:linear-gradient(180deg,transparent,#fff4e866 20%,#fff4e866 80%,transparent)}
+.divisor{display:block;width:180px;height:20px;margin:0 auto}
+/* Pie */
+footer{position:relative;min-height:220px;text-align:center;padding:3rem 1.25rem calc(4rem + env(safe-area-inset-bottom,0px));color:var(--acento-texto);font-size:.95rem}
+@media(min-width:600px){:root{--ancho-contenido:560px}section{padding:5rem 2rem}}
+@media(min-width:900px){:root{--ancho-contenido:720px}}
+@media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}.desliza{animation:none}}
+
+/* Portada sin foto: castillo de fondo y textos en malva */
+.hero.sin-foto{background:#FAD8D8 url("../assets/images/bg-castle.webp") center/cover no-repeat;color:var(--malva)}
+.hero.sin-foto::after{display:none}
+.hero.sin-foto .hero-xv,.hero.sin-foto .fecha,.hero.sin-foto .desliza{color:var(--malva)}
+.hero.sin-foto .nombre{color:var(--malva);text-shadow:none}
+/* Carroza del cierre */
+.carroza{display:block;width:min(70%,260px);height:auto;margin:0 auto 1rem}

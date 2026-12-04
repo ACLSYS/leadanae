@@ -1,0 +1,11 @@
+/* ubicacion.css — hora, lugar y enlace de mapa */
+.ubic-detalle{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;margin-top:1rem;padding:1.2rem 0}
+.ubic-detalle::before,.ubic-detalle::after{content:"";position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--oro),transparent)}
+.ubic-detalle::before{top:0}.ubic-detalle::after{bottom:0}
+.ubic-hora{padding:0 .6rem;font-family:var(--f-titulo);font-size:2rem;font-weight:700;line-height:1;color:var(--malva)}
+.ubic-hora small{display:block;margin-top:.3rem;font-size:.85rem;font-weight:600;letter-spacing:.2em}
+.ubic-lugar{position:relative;padding:0 .6rem;font-size:1rem;line-height:1.5}
+.ubic-lugar::before{content:"";position:absolute;left:0;top:-1.2rem;bottom:-1.2rem;width:1px;background:var(--oro)}
+.evento a.mapa{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;margin-top:1.1rem;padding:.4rem 1.2rem;border:1px solid var(--malva);border-radius:999px;font-size:.95rem;font-weight:600;color:var(--malva)}
+.evento a.mapa svg{width:1.2em;height:1.2em;fill:none;stroke:var(--oro);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.evento a.mapa:hover,.evento a.mapa:focus-visible{background:var(--malva);color:#fff}
