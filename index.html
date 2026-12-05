@@ -34,6 +34,9 @@
   <link rel="stylesheet" href="css/ubicacion.css">
   <link rel="stylesheet" href="css/sobre.css">
   <link rel="stylesheet" href="css/pase.css?v=1">
+  <link rel="stylesheet" href="css/creditos.css?v=1">
+  <link rel="stylesheet" href="css/sobres-efecto.css?v=1">
+  <link rel="stylesheet" href="css/vestimenta-efecto.css?v=1">
   <style>
     /* Recorta lo que sobresale (flores de las esquinas) para que la página mida el ancho de la pantalla */
     html { overflow-x: hidden; }
@@ -291,7 +294,26 @@
       <h2 class="titulo-seccion">Vestimenta</h2>
       <p class="formal">Formal · Casual</p>
       <svg class="ico par" viewBox="0 0 210 140" role="img" aria-label="Vestido y traje">
-        <use href="#d-vestimenta" />
+        <g class="vt-trazo" transform="translate(18 5)">
+          <path pathLength="1" d="M32 16 Q40 6 50 15 Q60 6 68 16"/>
+          <path pathLength="1" d="M32 16 C32 28 38 38 43 44"/><path pathLength="1" d="M68 16 C68 28 62 38 57 44"/>
+          <path pathLength="1" d="M43 44 L50 50 L57 44"/>
+          <path pathLength="1" d="M43 44 C26 56 8 90 5 114 C28 132 72 132 95 114"/><path pathLength="1" d="M57 44 C74 56 92 90 95 114"/>
+          <path pathLength="1" d="M50 50 C48 80 44 108 42 128"/><path pathLength="1" d="M50 50 C52 80 56 108 58 128"/>
+          <path pathLength="1" d="M47 48 C36 74 24 100 20 124"/><path pathLength="1" d="M53 48 C64 74 76 100 80 124"/>
+          <path pathLength="1" d="M45 46 C30 68 16 96 12 120"/><path pathLength="1" d="M55 46 C70 68 84 96 88 120"/>
+        </g>
+        <g class="vt-trazo vt-traje" transform="translate(128 5)">
+          <path pathLength="1" d="M22 6 L10 12 L6 22 V66 H16 V34"/><path pathLength="1" d="M48 6 L60 12 L64 22 V66 H54 V34"/>
+          <path pathLength="1" d="M16 34 L19 76 H51 L54 34"/>
+          <path pathLength="1" d="M22 6 L35 24 L48 6"/><path pathLength="1" d="M22 6 C24 26 30 38 35 50"/><path pathLength="1" d="M48 6 C46 26 40 38 35 50"/>
+          <path pathLength="1" d="M35 24 V50"/><path pathLength="1" d="M30 9 L35 12 L30 15 Z"/><path pathLength="1" d="M40 9 L35 12 L40 15 Z"/>
+          <circle pathLength="1" cx="35" cy="12" r="1.8"/><circle pathLength="1" cx="35" cy="58" r="1.3"/><circle pathLength="1" cx="35" cy="66" r="1.3"/>
+          <path pathLength="1" d="M19 76 L22 126 H33 L35 92 L37 126 H48 L51 76"/>
+        </g>
+        <path class="vt-destello" d="M10 51l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+        <path class="vt-destello" d="M204 18l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+        <path class="vt-destello" d="M119 94l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/>
       </svg>
     </section>
 
@@ -302,9 +324,17 @@
     <!-- 11. Regalos: lluvia de sobres -->
     <section class="reveal" id="regalo">
       <h2 class="titulo-seccion">Lluvia de sobres</h2>
-      <svg class="ico sobre" viewBox="0 0 300 100" aria-hidden="true">
-        <use href="#d-sobre" />
-      </svg>
+      <div class="rg-lluvia" aria-hidden="true"></div>
+      <div class="rg-escena" aria-hidden="true">
+        <div class="rg-sobre">
+          <div class="rg-capa rg-fondo"></div>
+          <div class="rg-solapa"></div>
+          <div class="rg-tarjeta"><b>♥</b><span>¡Gracias!</span></div>
+          <div class="rg-capa rg-frente"></div>
+          <svg class="rg-capa rg-pliegue" viewBox="0 0 280 160" preserveAspectRatio="none"><path d="M0 160L112 108M280 160L168 108M0 0L140 88L280 0"/></svg>
+          <div class="rg-sello">♥</div>
+        </div>
+      </div>
       <p class="texto">Tu compañía es nuestro mejor regalo.</p>
       <p class="texto bloque-extra">Si deseas obsequiarme algo, tendremos lluvia de sobres.</p>
     </section>
@@ -393,12 +423,12 @@
   </main>
 
   <!-- Footer -->
-  <footer>
-    <img class="flores flores-pie" src="assets/images/flowers-bottom.webp" alt="" aria-hidden="true"
+  <footer class="xv-pie">
+    <p class="pie-nombre">Lea Danae</p>
+    <p class="pie-evento">Mis XV años<br>19 de diciembre de 2026</p>
+    <p class="pie-firma">Desarrollado por <a href="https://aclsys.net/servicios" target="_blank" rel="noopener">ACLSYS</a></p>
+    <img class="pie-flores" src="assets/images/flowers-bottom.webp" alt="" aria-hidden="true"
       onerror="this.style.display='none'">
-    Lea Danae &middot; Mis XV años &middot; 2026
-    <p class="footer-credit">Desarrollado por <a href="https://aclsys.net/servicios" target="_blank"
-        rel="noopener">ACLSYS</a></p>
   </footer>
 
   <script src="js/main.js"></script>
@@ -408,6 +438,8 @@
   <script src="js/gallery.js"></script>
   <script src="js/rsvp.js"></script>
   <script src="js/effects.js"></script>
+  <script src="js/sobres-efecto.js?v=1"></script>
+  <script src="js/vestimenta-efecto.js?v=1"></script>
 </body>
 
 </html>
