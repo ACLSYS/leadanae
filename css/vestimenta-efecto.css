@@ -1,0 +1,15 @@
+/* ===== EFECTO A: el vestido y el traje se dibujan ===== */
+#vestimenta .par{stroke:var(--rosa-viejo);stroke-width:1.8;overflow:visible}
+.js #vestimenta .par .vt-trazo>*{stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.js #vestimenta.animar .par .vt-trazo>*{animation:xv-dibuja 2.4s ease forwards}
+.js #vestimenta.animar .par .vt-traje>*{animation-delay:.5s}
+@keyframes xv-dibuja{0%{opacity:0;stroke:var(--oro)}3%{opacity:1}75%{stroke:var(--oro)}100%{opacity:1;stroke-dashoffset:0;stroke:var(--rosa-viejo)}}
+#vestimenta .vt-destello{fill:var(--oro);stroke:none;transform-box:fill-box;transform-origin:center}
+.js #vestimenta .vt-destello{opacity:0}
+.js #vestimenta.animar .vt-destello{animation:xv-titila 1.4s ease 2.6s 2 forwards}
+@keyframes xv-titila{0%{opacity:0;transform:scale(.2)}50%{opacity:1;transform:scale(1.2)}100%{opacity:1;transform:scale(1)}}
+
+@media(prefers-reduced-motion:reduce){
+  .js #vestimenta .par .vt-trazo>*{opacity:1;stroke-dashoffset:0;animation:none!important}
+  .js #vestimenta .vt-destello{opacity:1;animation:none!important}
+}
