@@ -28,3 +28,9 @@
 @keyframes latido{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.08)}}
 .indicacion{position:absolute;left:50%;bottom:calc(7% + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:2;white-space:nowrap;font-family:var(--f-titulo);font-style:italic;font-size:1.15rem;color:var(--malva)}
 @media(prefers-reduced-motion:reduce){.libro,.sello{animation:none}.libro-tapa{transition:none}.bienvenida{transition:none}}
+
+/* Saltar y acceso sin animación */
+.saltar{position:absolute;top:calc(.9rem + env(safe-area-inset-top,0px));right:.9rem;z-index:3;min-height:44px;padding:.4rem 1rem;
+  font-family:var(--f-titulo);font-style:italic;font-size:1rem;color:var(--malva);border:1px solid #c6a36a99;border-radius:999px;background:#fff4e8aa}
+.bienvenida.rapido,.bienvenida.rapido .libro-tapa{transition:none}
+html:not(.js) .bienvenida{display:none}

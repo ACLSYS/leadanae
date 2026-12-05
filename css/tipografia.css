@@ -12,3 +12,17 @@ body{font-family:var(--f-texto);color:var(--texto)}
 .nombre-inv{font-family:var(--f-script);font-weight:400;font-size:2.6rem;line-height:1.1}
 .pregunta{font-family:var(--f-titulo);font-weight:700;font-size:1.05rem;color:var(--malva)}
 @media(min-width:600px){.titulo-seccion{font-size:2.4rem}.texto{font-size:1.15rem}.erase{font-size:3.6rem}}
+
+/* ---------- Cuento: tipografía clásica y aparición párrafo por párrafo ---------- */
+.cuento{--f-clasica:'IM Fell English','Cormorant Garamond',Georgia,serif}
+.cuento .erase{font-family:var(--f-clasica);font-style:italic;font-weight:400;font-size:2.8rem;line-height:1.15;color:var(--malva)}
+.cuento .erase::after{content:"";display:block;width:64px;height:1px;margin:.9rem auto 0;background:var(--oro)}
+.cuento .texto{font-family:var(--f-clasica);font-weight:400;font-size:1.28rem;line-height:1.85;color:#4a2f3d;text-wrap:pretty}
+.cuento .texto:last-of-type{font-style:italic;color:var(--malva)}
+.js .cuento.reveal{opacity:1;transform:none;transition:none}
+.js .cuento .erase,.js .cuento .texto{opacity:0;transform:translateY(14px);filter:blur(5px);
+  transition:opacity 1.6s ease,transform 1.6s ease,filter 1.6s ease}
+.js .cuento .leido{opacity:1;transform:none;filter:none}
+@media(min-width:600px){.cuento .erase{font-size:3.4rem}.cuento .texto{font-size:1.4rem}}
+@media(prefers-reduced-motion:reduce){.js .cuento .erase,.js .cuento .texto{opacity:1;transform:none;filter:none;transition:none}}
+

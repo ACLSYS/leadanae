@@ -31,7 +31,7 @@
 .datos{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
 .dato{font-size:.95rem;padding:.3rem .85rem;border-radius:999px;background:#ffffff22;border:1px solid #c6a36a99}
 .brillo,.reflejo{position:absolute;inset:0;pointer-events:none;z-index:1}
-.brillo{background:linear-gradient(115deg,transparent 38%,#fff4d855 50%,transparent 62%);transform:translateX(-130%);animation:barrido 6s ease-in-out 1.4s infinite}
+.brillo{background:linear-gradient(115deg,transparent 38%,#fff4d855 50%,transparent 62%);transform:translateX(-130%);animation:none}
 @keyframes barrido{0%,55%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
 .reflejo{background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),#ffffff55,transparent 55%);opacity:var(--go,0);transition:opacity .35s}
 .perfora{position:relative;height:0}

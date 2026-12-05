@@ -14,3 +14,23 @@ if ('IntersectionObserver' in window) {
 } else {
   elementos.forEach(el => el.classList.add('visible'));
 }
+
+// Cuento: cada párrafo aparece completo, uno tras otro, mientras se va leyendo
+(() => {
+  const partes = document.querySelectorAll('.cuento .erase, .cuento .texto');
+  if (!partes.length) return;
+  if (!('IntersectionObserver' in window)) {
+    partes.forEach(p => p.classList.add('leido'));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('leido');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.35, rootMargin: '0px 0px -8% 0px' });
+  partes.forEach(p => io.observe(p));
+})();
+

@@ -17,3 +17,9 @@ if (bienvenida) {
     if (window.iniciarMusica) window.iniciarMusica();
   }, { once: true });
 }
+
+// Saltar: abre la invitación sin la animación del libro
+const saltar = document.getElementById('saltar');
+if (saltar && bienvenida) {
+  saltar.addEventListener('click', () => bienvenida.classList.add('rapido'));
+}
