@@ -117,6 +117,12 @@
         <path transform="translate(192 104) scale(0.9)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2Z"
           stroke="#D99A9D" stroke-width="1.4" fill="none" stroke-linejoin="round" />
       </symbol>
+    <symbol id="it-misa" viewBox="0 0 48 48"><path d="M24 4v9M20.5 8h7"/><path d="M14 23l10-8 10 8v17H14z"/><path d="M20 40v-9a4 4 0 0 1 8 0v9"/><path d="M14 40V29l-7 4v7M34 40V29l7 4v7"/><path d="M5 40h38"/></symbol>
+      <symbol id="it-copas" viewBox="0 0 48 48"><path d="M11 12h26c0 8-5.5 13-13 13S11 20 11 12z"/><path d="M24 25v13M16 40h16"/><path d="M17 16.5h14" /><path d="M36 5l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/></symbol>
+      <symbol id="it-corona" viewBox="0 0 48 48"><path d="M8 35L6 16l10 8 8-12 8 12 10-8-2 19z"/><path d="M8 40h32"/><circle cx="6" cy="14" r="1.6"/><circle cx="24" cy="10" r="1.6"/><circle cx="42" cy="14" r="1.6"/></symbol>
+      <symbol id="it-cena" viewBox="0 0 48 48"><circle cx="24" cy="24" r="10"/><circle cx="24" cy="24" r="6"/><path d="M7 8v8a3.5 3.5 0 0 0 7 0V8M10.5 8v31"/><path d="M41 8c-4.5 3-5.5 9-5.5 15H41zM41 23v16"/></symbol>
+      <symbol id="it-musica" viewBox="0 0 48 48"><path d="M19 34V12l17-4v22"/><path d="M19 19l17-4"/><circle cx="14.5" cy="34" r="4.5"/><circle cx="31.5" cy="30" r="4.5"/></symbol>
+      <symbol id="it-luna" viewBox="0 0 48 48"><path d="M30 8a16 16 0 1 0 10 28A13 13 0 0 1 30 8z"/><path d="M37 8l1.2 3.3 3.3 1.2-3.3 1.2L37 17l-1.2-3.3-3.3-1.2 3.3-1.2z"/></symbol>
     </defs>
   </svg>
 
@@ -167,8 +173,11 @@
       <h2 class="erase">Érase una vez…</h2>
       <p class="texto">Una pequeña princesa que llegó al mundo para llenar de alegría los corazones de su familia.</p>
       <p class="texto bloque-extra">Hoy, aquella pequeña se ha convertido en una hermosa jovencita que, agradecida con
-        Dios por sus bendiciones y acompañada del amor de sus padres, Guillermo Tamayo y Margely Balam, y del cariño de
-        sus padrinos, Gloria Erguera y Efraín Balam, celebra una etapa maravillosa de su vida: sus XV años.</p>
+        Dios por sus bendiciones y acompañada del amor de sus padres,</p>
+      <p class="texto nombres">Guillermo Tamayo y Margely Balam</p>
+      <p class="texto linea-cuento">y del cariño de sus padrinos,</p>
+      <p class="texto nombres">Gloria Erguera y Efraín Balam,</p>
+      <p class="texto linea-cuento">celebra una etapa maravillosa de su vida: <strong>sus XV años.</strong></p>
       <p class="texto bloque-extra">Tengo el honor de invitarte a compartir conmigo esta noche tan especial, porque los
         cuentos más bonitos se escriben junto a las personas que amamos.</p>
     </section>
@@ -254,14 +263,12 @@
     <section class="reveal" id="itinerario">
       <h2 class="titulo-seccion">Itinerario</h2>
       <ol class="pasos">
-        <li class="paso" style="--i:0"><span class="hora">5:00 PM</span><span class="act">Misa</span></li>
-        <li class="paso" style="--i:1"><span class="hora">9:00 PM</span><span class="act">Recepción social</span></li>
-        <li class="paso" style="--i:2"><span class="hora">10:30 PM</span><span class="act">Vals de la quinceañera y
-            brindis</span></li>
-        <li class="paso" style="--i:3"><span class="hora">11:00 PM</span><span class="act">Cena</span></li>
-        <li class="paso" style="--i:4"><span class="hora">12:30 AM</span><span class="act">Se abre la pista de
-            baile</span></li>
-        <li class="paso" style="--i:5"><span class="hora">4:00 AM</span><span class="act">Fin del evento</span></li>
+        <li class="paso" style="--i:0"><span class="medalla"><svg class="ic-it" viewBox="0 0 48 48" aria-hidden="true"><use href="#it-misa"/></svg></span><span class="textos"><span class="hora">5:00 PM</span><span class="act">Misa</span></span></li>
+        <li class="paso" style="--i:1"><span class="medalla"><svg class="ic-it" viewBox="0 0 48 48" aria-hidden="true"><use href="#it-copas"/></svg></span><span class="textos"><span class="hora">9:00 PM</span><span class="act">Recepción social</span></span></li>
+        <li class="paso" style="--i:2"><span class="medalla"><svg class="ic-it" viewBox="0 0 48 48" aria-hidden="true"><use href="#it-corona"/></svg></span><span class="textos"><span class="hora">10:30 PM</span><span class="act">Vals de la quinceañera y brindis</span></span></li>
+        <li class="paso" style="--i:3"><span class="medalla"><svg class="ic-it" viewBox="0 0 48 48" aria-hidden="true"><use href="#it-cena"/></svg></span><span class="textos"><span class="hora">11:00 PM</span><span class="act">Cena</span></span></li>
+        <li class="paso" style="--i:4"><span class="medalla"><svg class="ic-it" viewBox="0 0 48 48" aria-hidden="true"><use href="#it-musica"/></svg></span><span class="textos"><span class="hora">12:30 AM</span><span class="act">Se abre la pista de baile</span></span></li>
+        <li class="paso" style="--i:5"><span class="medalla"><svg class="ic-it" viewBox="0 0 48 48" aria-hidden="true"><use href="#it-luna"/></svg></span><span class="textos"><span class="hora">4:00 AM</span><span class="act">Fin del evento</span></span></li>
       </ol>
     </section>
 

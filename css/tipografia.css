@@ -26,3 +26,8 @@ body{font-family:var(--f-texto);color:var(--texto)}
 @media(min-width:600px){.cuento .erase{font-size:3.4rem}.cuento .texto{font-size:1.4rem}}
 @media(prefers-reduced-motion:reduce){.js .cuento .erase,.js .cuento .texto{opacity:1;transform:none;filter:none;transition:none}}
 
+
+/* Cuento: nombres de padres y padrinos en su propia línea */
+.cuento .nombres{font-size:1.5rem;line-height:1.4;color:var(--malva);margin-top:.9rem}
+.cuento .linea-cuento{margin-top:.9rem}
+.cuento strong{font-weight:400;color:var(--malva);font-size:1.12em}
