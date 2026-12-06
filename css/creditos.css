@@ -10,3 +10,7 @@ footer.xv-pie{min-height:0;padding:3rem 0 env(safe-area-inset-bottom,0px);text-a
 footer.xv-pie{padding-top:2rem}
 .pie-evento,.pie-firma{margin-top:0}
 .pie-flores{display:block;width:min(62%,300px);margin:-.25rem auto 0 0}
+
+/* Flores del pie: se recortan por arriba con desvanecido (la imagen es alta, 1000x1105) */
+.pie-flores{width:min(70%,320px);height:170px;object-fit:cover;object-position:left bottom;margin:0 auto 0 0;
+  -webkit-mask-image:linear-gradient(to top,#000 60%,transparent);mask-image:linear-gradient(to top,#000 60%,transparent)}
