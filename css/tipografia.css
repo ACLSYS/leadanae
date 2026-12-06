@@ -31,3 +31,8 @@ body{font-family:var(--f-texto);color:var(--texto)}
 .cuento .nombres{font-size:1.5rem;line-height:1.4;color:var(--malva);margin-top:.9rem}
 .cuento .linea-cuento{margin-top:.9rem}
 .cuento strong{font-weight:400;color:var(--malva);font-size:1.12em}
+
+/* Cuento: más aire entre padres y padrinos */
+.cuento .nombres{margin-top:.6rem}
+.cuento .nombres + .linea-cuento{margin-top:1.8rem}
+.cuento .linea-cuento + .nombres{margin-top:.6rem}
