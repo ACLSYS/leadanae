@@ -34,3 +34,16 @@ if ('IntersectionObserver' in window) {
   partes.forEach(p => io.observe(p));
 })();
 
+
+// Carroza: llega rodando al entrar en pantalla (una sola vez)
+(() => {
+  const cierre = document.getElementById('cierre');
+  if (!cierre) return;
+  if (!('IntersectionObserver' in window)) { cierre.classList.add('animar'); return; }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { cierre.classList.add('animar'); io.disconnect(); }
+    });
+  }, { threshold: 0.35 });
+  io.observe(cierre);
+})();
