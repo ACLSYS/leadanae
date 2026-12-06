@@ -5,3 +5,8 @@ footer.xv-pie{min-height:0;padding:3rem 0 env(safe-area-inset-bottom,0px);text-a
 .pie-firma{margin-top:.4rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 16px;text-align:right;white-space:nowrap;font-size:.75rem;color:var(--texto)}
 .pie-firma a{display:inline-block;padding:12px 4px;color:#3773C5;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .pie-flores{width:min(100%,520px);height:auto;margin:0 auto;pointer-events:none}
+
+/* Pie compacto: flores como esquina inferior izquierda, sin ocupar todo el ancho */
+footer.xv-pie{padding-top:2rem}
+.pie-evento,.pie-firma{margin-top:0}
+.pie-flores{display:block;width:min(62%,300px);margin:-.25rem auto 0 0}
