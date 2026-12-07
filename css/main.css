@@ -41,3 +41,7 @@ footer{position:relative;min-height:220px;text-align:center;padding:3rem 1.25rem
 @keyframes xv-llega{0%{opacity:1;translate:-110vw 0}100%{opacity:1;translate:0 0}}
 @keyframes xv-bamboleo{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-6px) rotate(-1.2deg)}75%{transform:translateY(-3px) rotate(1.2deg)}}
 @media(prefers-reduced-motion:reduce){.js #cierre .carroza{opacity:1;translate:none;animation:none!important}}
+
+/* Portada: flores a la izquierda y corona discreta */
+.hero .flores{left:0;right:auto;transform:scaleX(-1);width:min(52%,250px)}
+.hero .corona{width:min(36%,135px);opacity:.65}
