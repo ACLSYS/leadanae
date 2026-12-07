@@ -13,7 +13,7 @@
   <meta property="og:title" content="Mis XV años — Lea Danae">
   <meta property="og:description" content="Estás invitado a celebrar mis XV años. 19 de diciembre de 2026">
   <!-- PENDIENTE: cambiar TUUSUARIO y REPO por la URL final de GitHub Pages -->
-  <meta property="og:image" content="https://aclsys.github.io/leadanae/assets/images/og.jpg">
+  <meta property="og:image" content="https://aclsys.github.io/leadanae/assets/images/og-image.jpg">
 
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,6 +37,7 @@
   <link rel="stylesheet" href="css/creditos.css?v=4">
   <link rel="stylesheet" href="css/sobres-efecto.css?v=1">
   <link rel="stylesheet" href="css/vestimenta-efecto.css?v=1">
+  <link rel="stylesheet" href="css/mensaje.css?v=2">
   <style>
     /* Recorta lo que sobresale (flores de las esquinas) para que la página mida el ancho de la pantalla */
     html { overflow-x: hidden; }
@@ -169,20 +170,19 @@
   </header>
 
   <main>
-    <!-- 03. El cuento -->
+    <!-- 03. El cuento (mensaje en tarjeta, iPhone first) -->
     <section class="reveal cuento" id="cuento">
-      <img class="flores flores-lado" src="assets/images/flowers-side.webp" alt="" aria-hidden="true"
-        onerror="this.style.display='none'">
-      <h2 class="erase">Érase una vez…</h2>
-      <p class="texto">Una pequeña princesa que llegó al mundo para llenar de alegría los corazones de su familia.</p>
-      <p class="texto bloque-extra">Hoy, aquella pequeña se ha convertido en una hermosa jovencita que, agradecida con
-        Dios por sus bendiciones y acompañada del amor de sus padres,</p>
-      <p class="texto nombres">Guillermo Tamayo y Margely Balam</p>
-      <p class="texto linea-cuento">y del cariño de sus padrinos,</p>
-      <p class="texto nombres">Gloria Erguera y Efraín Balam,</p>
-      <p class="texto linea-cuento">celebra una etapa maravillosa de su vida: <strong>sus XV años.</strong></p>
-      <p class="texto bloque-extra">Tengo el honor de invitarte a compartir conmigo esta noche tan especial, porque los
-        cuentos más bonitos se escriben junto a las personas que amamos.</p>
+      <div class="xv-msg">
+        <div class="xv-msg-corona" aria-hidden="true">♛</div>
+        <p class="texto xv-msg-intro">Una pequeña princesa llegó al mundo para llenar de alegría los corazones de su familia.</p>
+        <div class="xv-msg-sep" aria-hidden="true">✦✦✦</div>
+        <p class="texto">Hoy, aquella pequeña se ha convertido en una hermosa jovencita que, agradecida con Dios por todas sus bendiciones y rodeada del amor de sus padres,</p>
+        <p class="texto xv-msg-nombres"><span>Guillermo Tamayo</span> <i class="y">y</i> <span>Margely Balam</span></p>
+        <p class="texto">y del cariño de sus padrinos,</p>
+        <p class="texto xv-msg-nombres"><span>Gloria Erguera</span> <i class="y">y</i> <span>Efraín Balam</span></p>
+        <p class="texto">celebra una de las etapas más maravillosas de su vida:</p>
+        <h2 class="texto xv-msg-titulo">¡Sus XV años!</h2>
+      </div>
     </section>
 
     <!-- Foto 1 -->
@@ -440,6 +440,7 @@
   <script src="js/effects.js"></script>
   <script src="js/sobres-efecto.js?v=1"></script>
   <script src="js/vestimenta-efecto.js?v=1"></script>
+  <script src="js/mensaje.js?v=1"></script>
 </body>
 
 </html>

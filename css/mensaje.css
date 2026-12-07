@@ -1,0 +1,105 @@
+/* mensaje.css — Mobile first (iPhone 375–430px). Escala con min-width. */
+
+#cuento { padding-inline: 8px; }
+
+#cuento .xv-msg {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px 15px;
+  text-align: center;
+  color: #6d2b45;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+#cuento .xv-msg p {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin: 0 0 14px;
+  color: #6d2b45;
+  text-wrap: pretty;
+}
+#cuento .xv-msg p.xv-msg-intro { font-style: italic; font-size: 1.22rem; }
+
+#cuento .xv-msg-corona {
+  font-size: 2.4rem;
+  line-height: 1;
+  color: #c9a14a;
+  margin-bottom: 12px;
+}
+#cuento .xv-msg-sep {
+  color: #c9a14a;
+  font-size: 1rem;
+  letter-spacing: 8px;
+  margin: 4px 0 18px;
+  padding-left: 8px;
+}
+
+#cuento .xv-msg p.xv-msg-nombres {
+  font-family: 'Great Vibes', cursive;
+  font-weight: 400;
+  font-size: clamp(2rem, 8.8vw, 2.6rem);
+  line-height: 1.25;
+  color: #ad1457;
+  margin: 2px 0 20px;
+}
+#cuento .xv-msg-nombres span { display: block; }
+#cuento .xv-msg-nombres .y {
+  display: block;
+  font-style: normal;
+  font-size: .62em;
+  line-height: 1.1;
+  color: #c9a14a;
+}
+
+#cuento .xv-msg .xv-msg-titulo {
+  font-family: 'Great Vibes', cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: clamp(2.6rem, 14vw, 3.6rem);
+  line-height: 1.15;
+  color: #c2185b;
+  margin: 8px 0 0;
+  text-wrap: balance;
+}
+
+/* Neutraliza .cuento .texto:last-of-type de tipografia.css */
+#cuento .xv-msg p:last-of-type { color: #6d2b45; }
+#cuento .xv-msg p.xv-msg-nombres:last-of-type { color: #ad1457; }
+
+
+@media (min-width: 600px) {
+  #cuento { padding-inline: 20px; }
+  #cuento .xv-msg { padding: 40px 15px; }
+  #cuento .xv-msg p { font-size: 1.3rem; line-height: 1.7; margin-bottom: 18px; }
+  #cuento .xv-msg p.xv-msg-intro { font-size: 1.4rem; }
+  #cuento .xv-msg-corona { font-size: 2.8rem; }
+  #cuento .xv-msg p.xv-msg-nombres { font-size: 2.3rem; }
+  #cuento .xv-msg-nombres span,
+  #cuento .xv-msg-nombres .y { display: inline-block; font-size: inherit; color: inherit; }
+  #cuento .xv-msg .xv-msg-titulo { font-size: 4.8rem; }
+}
+
+
+/* ---------- Aparición párrafo por párrafo (la activa js/mensaje.js) ---------- */
+.js.msg-anim #cuento .xv-msg > * {
+  opacity: 0;
+  transform: translateY(14px);
+  filter: blur(4px);
+  transition: opacity 1.6s ease, transform 1.6s ease, filter 1.6s ease;
+}
+.js.msg-anim #cuento .xv-msg > .leido {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .js.msg-anim #cuento .xv-msg > * { opacity: 1; transform: none; filter: none; transition: none; }
+}
